@@ -1,1 +1,2 @@
-Welcome to the ABC2016SpringServer wiki!
+## 各種情報
+[[センサデータ圧縮フォーマット|センサデータ圧縮フォーマット]]
